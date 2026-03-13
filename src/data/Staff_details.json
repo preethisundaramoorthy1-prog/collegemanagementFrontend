@@ -1,0 +1,6 @@
+[
+ { "id":1, "name":"Ramesh", "department":"CSE", "staffid":"ST001", "phone":"9876543210" },
+ { "id":2, "name":"Lakshmi", "department":"IT", "staffid":"ST002", "phone":"9876543211" },
+ { "id":3, "name":"Kumar", "department":"ECE", "staffid":"ST003", "phone":"9876543212" },
+ { "id":4, "name":"Priya", "department":"CSBS", "staffid":"ST004", "phone":"9876543213" }
+]

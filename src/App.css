@@ -1,0 +1,149 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* Top control section */
+form{
+  margin-bottom:15px;
+}
+
+/* Search input */
+input[type="text"]{
+  padding:10px 14px;
+  width:220px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+  font-size:14px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  transition:0.2s;
+}
+
+/* Input focus */
+input[type="text"]:focus{
+  transform:scale(1.03);
+  box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+button{
+  padding:8px 18px;
+  margin-right:8px;
+  border:none;
+  border-radius:8px;
+  font-size:14px;
+  font-weight:600;
+  cursor:pointer;
+  color:white;
+  background:linear-gradient(135deg,#60a5fa,#f472b6);
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+  transition:0.25s;
+}
+
+/* Hover effect */
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(0,0,0,0.25);
+  background:linear-gradient(135deg,#3b82f6,#ec4899);
+}
+
+/* Click effect */
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* background */
+.home-wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:linear-gradient(135deg,#c523e6,#49d4db);
+}
+
+/* main box */
+.home-box{
+  width:420px;
+  background:white;
+  padding:40px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* college title */
+.college-title{
+  font-size:28px;
+  color:#2c3e50;
+  margin-bottom:10px;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+/* subtitle */
+.subtitle{
+  color:#7f8c8d;
+  margin-bottom:30px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* button area */
+.button-section{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+/* buttons */
+.home-button{
+  padding:12px;
+  font-size:18px;
+  border:none;
+  border-radius:6px;
+  background:#c311c9;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.home-button:hover{
+  background:#8412b9;
+}

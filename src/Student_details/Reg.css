@@ -1,0 +1,61 @@
+/* Page background */
+.formContainer{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#eff6ff,#fdf2f8);
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Form card */
+.formCard{
+    background:white;
+    padding:35px;
+    width:320px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+/* Title */
+.formCard h2{
+    text-align:center;
+    margin-bottom:10px;
+    color:#2563eb;
+}
+
+/* Inputs */
+.formCard input{
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #d1d5db;
+    font-size:14px;
+    outline:none;
+    transition:0.2s;
+}
+
+/* Input focus */
+.formCard input:focus{
+    border-color:#60a5fa;
+    box-shadow:0 0 5px rgba(96,165,250,0.5);
+}
+
+/* Button */
+.formCard button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(90deg,#60a5fa,#f9a8d4);
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Button hover */
+.formCard button:hover{
+    transform:scale(1.05);
+}
